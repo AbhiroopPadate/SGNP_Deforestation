@@ -1,0 +1,13 @@
+Feature,Importance
+Altitude,1441.0
+Aspect,1336.0
+Distance_Agricultural,1166.0
+Distance_Builtup,1125.0
+Distance_Forest,1103.0
+Distance_Settlement,1084.0
+Forest_Density1,1061.0
+Population,975.0
+Road,923.0
+SettlementDensity,492.0
+Slope,336.0
+Water,253.0
